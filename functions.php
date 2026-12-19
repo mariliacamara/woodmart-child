@@ -27,6 +27,9 @@ add_action( 'after_setup_theme', function () {
   load_child_theme_textdomain( 'zincomed-child', get_stylesheet_directory() . '/languages' );
 } );
 
+/* Grafia do Acordo Ortográfico nos textos dos plugins («facturação» → «faturação»). */
+require_once get_stylesheet_directory() . '/inc/grafia.php';
+
 add_action( 'wp_enqueue_scripts', function () {
   wp_enqueue_style(
     'zincomed-child',

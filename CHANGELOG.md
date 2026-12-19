@@ -8,6 +8,17 @@ e o projeto usa [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [2.1.10] - 2026-12-19
+
+### Fixed
+
+- Grafia antiga nas traduções pt_PT dos plugins (WooCommerce sobretudo):
+  «facturação», «actualizar», «acção», «óptimo»… passam à grafia atual em
+  todos os textos traduzidos, incluindo os blocos do carrinho e da
+  finalização da compra (traduções dos scripts) e os e-mails
+  (`inc/grafia.php`). Lista fechada; secção, contacto, opção, caracteres
+  etc. não mudam. Desliga-se com o filtro `zincomed_grafia_ativa`.
+
 ## [2.1.9] - 2026-11-26
 
 ### Added
